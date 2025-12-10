@@ -1,0 +1,19 @@
+﻿using System;
+
+namespace WebApplication2.Models
+{
+    public class Equipo
+    {
+        public int EquipoID { get; set; }
+        public string Nombre { get; set; }
+        public string Descripcion { get; set; }
+        public string Marca { get; set; }
+        public string Modelo { get; set; }
+        public string NumeroSerie { get; set; }
+        public DateTime? FechaAdquisicion { get; set; }
+        public int? TecnicoAsignadoID { get; set; }
+        public string TecnicoAsignado { get; set; }
+        public string Estado { get; set; }
+        public bool Activo { get; set; }
+    }
+}

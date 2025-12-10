@@ -1,0 +1,15 @@
+﻿namespace WebApplication2
+{
+    partial class MenuPrincipal
+    {
+        protected global::System.Web.UI.HtmlControls.HtmlForm form1;
+        protected global::System.Web.UI.WebControls.Label lblNombreUsuario;
+        protected global::System.Web.UI.WebControls.Button btnCerrarSesion;
+        protected global::System.Web.UI.WebControls.Button btnUsuarios;
+        protected global::System.Web.UI.WebControls.Button btnEquipos;
+        protected global::System.Web.UI.WebControls.Button btnTecnicos;
+        protected global::System.Web.UI.WebControls.Button btnReparaciones;
+        protected global::System.Web.UI.WebControls.Button btnAsignaciones;
+        protected global::System.Web.UI.WebControls.Button btnDetalles;
+    }
+}

@@ -1,0 +1,163 @@
+﻿using System;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using WebApplication2.Logic;
+using WebApplication2.Models;
+
+namespace WebApplication2
+{
+    public partial class Equipos : System.Web.UI.Page
+    {
+        protected void Page_Load(object sender, EventArgs e)
+        {
+            if (Session["Usuario"] == null)
+            {
+                Response.Redirect("Login.aspx");
+            }
+
+            if (!IsPostBack)
+            {
+                CargarTecnicos();
+                CargarEquipos();
+            }
+        }
+
+        private void CargarTecnicos()
+        {
+            try
+            {
+                ddlTecnico.DataSource = TecnicoBLL.Consultar();
+                ddlTecnico.DataBind();
+                ddlTecnico.Items.Insert(0, new ListItem("-- Seleccione --", "0"));
+            }
+            catch (Exception ex)
+            {
+                MostrarMensaje("Error al cargar técnicos: " + ex.Message, "danger");
+            }
+        }
+
+        private void CargarEquipos()
+        {
+            try
+            {
+                gvEquipos.DataSource = EquipoBLL.Consultar();
+                gvEquipos.DataBind();
+            }
+            catch (Exception ex)
+            {
+                MostrarMensaje("Error al cargar equipos: " + ex.Message, "danger");
+            }
+        }
+
+        protected void btnGuardar_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                Equipo equipo = new Equipo
+                {
+                    EquipoID = Convert.ToInt32(hfEquipoID.Value),
+                    Nombre = txtNombre.Text.Trim(),
+                    Descripcion = txtDescripcion.Text.Trim(),
+                    Marca = txtMarca.Text.Trim(),
+                    Modelo = txtModelo.Text.Trim(),
+                    NumeroSerie = txtNumeroSerie.Text.Trim(),
+                    FechaAdquisicion = string.IsNullOrEmpty(txtFechaAdquisicion.Text) ? (DateTime?)null : Convert.ToDateTime(txtFechaAdquisicion.Text),
+                    TecnicoAsignadoID = ddlTecnico.SelectedValue != "0" ? (int?)Convert.ToInt32(ddlTecnico.SelectedValue) : null,
+                    Estado = ddlEstado.SelectedValue
+                };
+
+                if (equipo.EquipoID == 0)
+                {
+                    EquipoBLL.Crear(equipo);
+                    MostrarMensaje("Equipo creado exitosamente", "success");
+                }
+                else
+                {
+                    EquipoBLL.Modificar(equipo);
+                    MostrarMensaje("Equipo modificado exitosamente", "success");
+                }
+
+                LimpiarFormulario();
+                CargarEquipos();
+            }
+            catch (Exception ex)
+            {
+                MostrarMensaje("Error: " + ex.Message, "danger");
+            }
+        }
+
+        protected void gvEquipos_RowCommand(object sender, GridViewCommandEventArgs e)
+        {
+            int equipoID = Convert.ToInt32(e.CommandArgument);
+
+            if (e.CommandName == "Editar")
+            {
+                try
+                {
+                    Equipo equipo = EquipoBLL.ConsultarPorID(equipoID);
+                    if (equipo != null)
+                    {
+                        hfEquipoID.Value = equipo.EquipoID.ToString();
+                        txtNombre.Text = equipo.Nombre;
+                        txtDescripcion.Text = equipo.Descripcion;
+                        txtMarca.Text = equipo.Marca;
+                        txtModelo.Text = equipo.Modelo;
+                        txtNumeroSerie.Text = equipo.NumeroSerie;
+                        txtFechaAdquisicion.Text = equipo.FechaAdquisicion?.ToString("yyyy-MM-dd") ?? "";
+                        ddlTecnico.SelectedValue = equipo.TecnicoAsignadoID?.ToString() ?? "0";
+                        ddlEstado.SelectedValue = equipo.Estado;
+                        lblTitulo.Text = "Editar Equipo";
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MostrarMensaje("Error al cargar equipo: " + ex.Message, "danger");
+                }
+            }
+            else if (e.CommandName == "Eliminar")
+            {
+                try
+                {
+                    EquipoBLL.Borrar(equipoID);
+                    MostrarMensaje("Equipo eliminado exitosamente", "success");
+                    CargarEquipos();
+                }
+                catch (Exception ex)
+                {
+                    MostrarMensaje("Error al eliminar: " + ex.Message, "danger");
+                }
+            }
+        }
+
+        protected void btnCancelar_Click(object sender, EventArgs e)
+        {
+            LimpiarFormulario();
+        }
+
+        protected void btnVolver_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("MenuPrincipal.aspx");
+        }
+
+        private void LimpiarFormulario()
+        {
+            hfEquipoID.Value = "0";
+            txtNombre.Text = "";
+            txtDescripcion.Text = "";
+            txtMarca.Text = "";
+            txtModelo.Text = "";
+            txtNumeroSerie.Text = "";
+            txtFechaAdquisicion.Text = "";
+            ddlTecnico.SelectedValue = "0";
+            ddlEstado.SelectedValue = "Operativo";
+            lblTitulo.Text = "Nuevo Equipo";
+        }
+
+        private void MostrarMensaje(string mensaje, string tipo)
+        {
+            pnlMensaje.Visible = true;
+            lblMensaje.Text = mensaje;
+            pnlMensaje.CssClass = $"alert alert-{tipo}";
+        }
+    }
+}

@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USUARIO\\Desktop\\Proyecto Final 2 progra 2\\ProyectoFinalProgra2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{60C835F9-54BC-4858-9AC4-BF9054DE2AAA}|WebApplication2\\ProyectoFinalProgra2.csproj|c:\\users\\usuario\\desktop\\proyecto final 2 progra 2\\proyectofinalprogra2\\webapplication2\\tecnicos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{60C835F9-54BC-4858-9AC4-BF9054DE2AAA}|WebApplication2\\ProyectoFinalProgra2.csproj|solutionrelative:webapplication2\\tecnicos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60C835F9-54BC-4858-9AC4-BF9054DE2AAA}|WebApplication2\\ProyectoFinalProgra2.csproj|c:\\users\\usuario\\desktop\\proyecto final 2 progra 2\\proyectofinalprogra2\\webapplication2\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{60C835F9-54BC-4858-9AC4-BF9054DE2AAA}|WebApplication2\\ProyectoFinalProgra2.csproj|solutionrelative:webapplication2\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60C835F9-54BC-4858-9AC4-BF9054DE2AAA}|WebApplication2\\ProyectoFinalProgra2.csproj|C:\\Users\\USUARIO\\Desktop\\Proyecto Final 2 progra 2\\ProyectoFinalProgra2\\webapplication2\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{60C835F9-54BC-4858-9AC4-BF9054DE2AAA}|WebApplication2\\ProyectoFinalProgra2.csproj|solutionrelative:webapplication2\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60C835F9-54BC-4858-9AC4-BF9054DE2AAA}|WebApplication2\\ProyectoFinalProgra2.csproj|C:\\Users\\USUARIO\\Desktop\\Proyecto Final 2 progra 2\\ProyectoFinalProgra2\\webapplication2\\contact.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{60C835F9-54BC-4858-9AC4-BF9054DE2AAA}|WebApplication2\\ProyectoFinalProgra2.csproj|solutionrelative:webapplication2\\contact.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60C835F9-54BC-4858-9AC4-BF9054DE2AAA}|WebApplication2\\ProyectoFinalProgra2.csproj|C:\\Users\\USUARIO\\Desktop\\Proyecto Final 2 progra 2\\ProyectoFinalProgra2\\webapplication2\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{60C835F9-54BC-4858-9AC4-BF9054DE2AAA}|WebApplication2\\ProyectoFinalProgra2.csproj|solutionrelative:webapplication2\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60C835F9-54BC-4858-9AC4-BF9054DE2AAA}|WebApplication2\\ProyectoFinalProgra2.csproj|C:\\Users\\USUARIO\\Desktop\\Proyecto Final 2 progra 2\\ProyectoFinalProgra2\\webapplication2\\images\\bg1.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{60C835F9-54BC-4858-9AC4-BF9054DE2AAA}|WebApplication2\\ProyectoFinalProgra2.csproj|solutionrelative:webapplication2\\images\\bg1.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Tecnicos.aspx",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Proyecto Final 2 progra 2\\ProyectoFinalProgra2\\WebApplication2\\Tecnicos.aspx",
+              "RelativeDocumentMoniker": "WebApplication2\\Tecnicos.aspx",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Proyecto Final 2 progra 2\\ProyectoFinalProgra2\\WebApplication2\\Tecnicos.aspx",
+              "RelativeToolTip": "WebApplication2\\Tecnicos.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-10T01:39:19.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Proyecto Final 2 progra 2\\ProyectoFinalProgra2\\WebApplication2\\Default.aspx",
+              "RelativeDocumentMoniker": "WebApplication2\\Default.aspx",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Proyecto Final 2 progra 2\\ProyectoFinalProgra2\\WebApplication2\\Default.aspx",
+              "RelativeToolTip": "WebApplication2\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-09T03:04:23.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Contact.aspx",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Proyecto Final 2 progra 2\\ProyectoFinalProgra2\\WebApplication2\\Contact.aspx",
+              "RelativeDocumentMoniker": "WebApplication2\\Contact.aspx",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Proyecto Final 2 progra 2\\ProyectoFinalProgra2\\WebApplication2\\Contact.aspx",
+              "RelativeToolTip": "WebApplication2\\Contact.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-09T03:04:14.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "About.aspx",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Proyecto Final 2 progra 2\\ProyectoFinalProgra2\\WebApplication2\\About.aspx",
+              "RelativeDocumentMoniker": "WebApplication2\\About.aspx",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Proyecto Final 2 progra 2\\ProyectoFinalProgra2\\WebApplication2\\About.aspx",
+              "RelativeToolTip": "WebApplication2\\About.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-09T03:04:10.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Proyecto Final 2 progra 2\\ProyectoFinalProgra2\\WebApplication2\\Login.aspx",
+              "RelativeDocumentMoniker": "WebApplication2\\Login.aspx",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Proyecto Final 2 progra 2\\ProyectoFinalProgra2\\WebApplication2\\Login.aspx",
+              "RelativeToolTip": "WebApplication2\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-29T03:15:17.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "bg1.png -  [Espa\u00F1ol (M\u00E9xico)] - PNG [2478x1384, 32 bits, PNG]",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\Proyecto Final 2 progra 2\\ProyectoFinalProgra2\\WebApplication2\\images\\bg1.png",
+              "RelativeDocumentMoniker": "WebApplication2\\images\\bg1.png",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\Examen Final progra 2\\ProyectoFinalProgra2\\WebApplication2\\images\\bg1.png -  [Espa\u00F1ol (M\u00E9xico)] - PNG [2478x1384, 32 bits, PNG]",
+              "RelativeToolTip": "..\\..\\Examen Final progra 2\\ProyectoFinalProgra2\\WebApplication2\\images\\bg1.png -  [Espa\u00F1ol (M\u00E9xico)] - PNG [2478x1384, 32 bits, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-11-30T04:39:19.353Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
